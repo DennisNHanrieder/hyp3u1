@@ -36,14 +36,12 @@ function renderData() {
 }
 
 function removeEntry(i) {
-
     notesData.splice(i, 1);
     localStorage.setItem(STORAGE_KEY, JSON.stringify(notesData));
     renderData();
 }
 
 function clearData() {
-
     notesData = [];
     localStorage.removeItem(STORAGE_KEY);
     renderData();
@@ -53,11 +51,10 @@ function clearData() {
     const data = localStorage.getItem(STORAGE_KEY);
 
     if (data) {
-
-        renderData();
+        notesData = JSON.parse(data); // Populate the notesData array
+        renderData(); // Display the saved data
     }
-})()
-
+})();
 
 document.querySelector("#save").addEventListener("click", saveData);
 document.querySelector("#clear").addEventListener("click", clearData);
