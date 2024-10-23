@@ -51,8 +51,8 @@ function clearData() {
     const data = localStorage.getItem(STORAGE_KEY);
 
     if (data) {
-        notesData = JSON.parse(data); // Populate the notesData array
-        renderData(); // Display the saved data
+        notesData = JSON.parse(data);
+        renderData();
     }
 })();
 
