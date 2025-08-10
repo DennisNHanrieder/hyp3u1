@@ -41,4 +41,8 @@ git clone <https://github.com/DennisNHanrieder/hyp3u1.git>
 3. Submit a pull request describing your changes.
 
 - **localStorage API** — Stores and retrieves notes in JSON format.  
+- **JavaScript DOM API** — Renders and updates the note list dynamically.
+
+## What powers the core functionality?  
+- **localStorage API** — Stores and retrieves notes in JSON format.  
 - **JavaScript DOM API** — Renders and updates the note list dynamically.  
